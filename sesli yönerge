@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Atatürk Üniversitesi - Sesli Yönerge</title>
+</head>
+<body style="font-family: Arial; text-align:center; margin-top:50px;">
+
+    <h1>Atatürk Üniversitesi</h1>
+    <h2>Öğrenci Yönergesi – Sesli Anlatım</h2>
+
+    <p>
+        Bu sayfada Atatürk Üniversitesi yönergelerinden biri
+        ElevenLabs kullanılarak sesli ajana dönüştürülmüştür.
+    </p>
+
+    <audio controls>
+        <source src="atatürk_universitesi_yonerge.mp3" type="audio/mpeg">
+        Tarayıcınız ses etiketini desteklemiyor.
+    </audio>
+
+</body>
+</html>
